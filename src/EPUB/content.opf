@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2026-01-02T13:36:27Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20260102133627</dc:identifier>
+    <dc:title>विम्ब-प्रतिविम्ब</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">शङ्कर लामिछाने</dc:creator>
+    <dc:date>2026-01-02T13:36:27Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="बुक हिल पब्लिकेसन (शङ्कर लामिछाने)"></meta>
+    <meta name="source_edition" content="प्रथम"></meta>
+    <meta name="source_year" content="२०७५"></meta>
+    <meta name="source_isbn" content=""></meta>
+    <meta name="book_about" content="शङ्कर लामिछानेद्वारा लिखित 'विम्ब-प्रतिविम्ब' नेपाली साहित्य जगत्‌का महान् हस्तीहरूका प्रति समर्पित एक उत्कृष्ट कृति हो। यस पुस्तकमा लेखकले नेपाली साहित्यका विभिन्न कालजयी व्यक्तित्वहरूको जीवनका विविध आयाम र उनीहरूका महत्त्वपूर्ण कृतिहरूको गहिरो विश्लेषण गरेका छन्। लेखकले ती प्रसिद्ध व्यक्तित्वहरूको जीवनसँग जोडिएका अत्यन्तै चाखलाग्दा र अहिलेसम्म सार्वजनिक नभएका रहस्यमय तथ्यहरूलाई बाहिर ल्याउँदै उनीहरूको जीवन्त चित्रण गरेका छन्। एक प्रकारले यो पुस्तक साहित्यिक व्यक्तित्वहरूको संक्षिप्त जीवनीको सङ्गालो जस्तै छ, जसमा उनीहरूको कार्यकुशलता, नेपाली साहित्यमा पुर्‍याएको अतुलनीय योगदान र उनीहरूका अधुरा सपनाहरूलाई निकै मार्मिक ढङ्गले प्रस्तुत गरिएको छ। अत्यन्तै सरल, सुबोध र स्पष्ट भाषा शैलीमा लेखिएको यो पुस्तकले पाठकलाई साहित्यकारहरूको वास्तविक स्वरूप र विचारसँग सजिलै साक्षात्कार गराउँछ। नेपाली साहित्यको इतिहास र स्रष्टाहरूको योगदानलाई बुझ्न चाहने जोकोहीका लागि यो कृति एक अमूल्य र उत्कृष्ट रत्नका रूपमा रहेको छ।"></meta>
+    <meta name="book_genre" content="निबन्धसङ्ग्रह"></meta>
+    <meta name="book_slug" content="bimba-pratibimba"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/bhumika.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/ambar-gurung.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="text/gopalprasad-rimal.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="text/tulasinath-dhungel.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item href="text/parijat.xhtml" id="chapter_8" media-type="application/xhtml+xml"/>
+    <item href="text/balchandra-sharma.xhtml" id="chapter_9" media-type="application/xhtml+xml"/>
+    <item href="text/bhimdharshan-roka.xhtml" id="chapter_10" media-type="application/xhtml+xml"/>
+    <item href="text/bhupi-sherchan.xhtml" id="chapter_11" media-type="application/xhtml+xml"/>
+    <item href="text/laxmiprasad-devkota.xhtml" id="chapter_12" media-type="application/xhtml+xml"/>
+    <item href="text/devkota-kehi-flashback.xhtml" id="chapter_13" media-type="application/xhtml+xml"/>
+    <item href="text/lekhnath-paudyal.xhtml" id="chapter_14" media-type="application/xhtml+xml"/>
+    <item href="text/bishweshworprasad-koirala.xhtml" id="chapter_15" media-type="application/xhtml+xml"/>
+    <item href="text/hridayachandrasingh-pradhan.xhtml" id="chapter_16" media-type="application/xhtml+xml"/>
+    <item href="text/shankar-lamichhane.xhtml" id="chapter_17" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+    <itemref idref="chapter_8"/>
+    <itemref idref="chapter_9"/>
+    <itemref idref="chapter_10"/>
+    <itemref idref="chapter_11"/>
+    <itemref idref="chapter_12"/>
+    <itemref idref="chapter_13"/>
+    <itemref idref="chapter_14"/>
+    <itemref idref="chapter_15"/>
+    <itemref idref="chapter_16"/>
+    <itemref idref="chapter_17"/>
+  </spine>
+</package>

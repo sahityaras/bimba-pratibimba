@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta content="20260102133627" name="dtb:uid"/>
+    <meta content="0" name="dtb:depth"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>विम्ब-प्रतिविम्ब</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="chapter_0">
+      <navLabel>
+        <text>आवरण पृष्ठ</text>
+      </navLabel>
+      <content src="text/coverpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_1">
+      <navLabel>
+        <text>शीर्षक पृष्ठ</text>
+      </navLabel>
+      <content src="text/titlepage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_2">
+      <navLabel>
+        <text>प्रतिलिपि अधिकार पृष्ठ</text>
+      </navLabel>
+      <content src="text/copyrightpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_3">
+      <navLabel>
+        <text>विषयसूची</text>
+      </navLabel>
+      <content src="text/tocpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_4">
+      <navLabel>
+        <text>भूमिका</text>
+      </navLabel>
+      <content src="text/bhumika.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_5">
+      <navLabel>
+        <text>अम्बर गुरुङ्ग</text>
+      </navLabel>
+      <content src="text/ambar-gurung.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_6">
+      <navLabel>
+        <text>गोपालप्रसाद रिमाल</text>
+      </navLabel>
+      <content src="text/gopalprasad-rimal.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_7">
+      <navLabel>
+        <text>तुलसीनाथ ढुङ्गेल</text>
+      </navLabel>
+      <content src="text/tulasinath-dhungel.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_8">
+      <navLabel>
+        <text>पारिजात</text>
+      </navLabel>
+      <content src="text/parijat.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_9">
+      <navLabel>
+        <text>बालचन्द्र शर्मा</text>
+      </navLabel>
+      <content src="text/balchandra-sharma.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_10">
+      <navLabel>
+        <text>भीमदर्शन रोका</text>
+      </navLabel>
+      <content src="text/bhimdharshan-roka.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_11">
+      <navLabel>
+        <text>भूपी शेरचन</text>
+      </navLabel>
+      <content src="text/bhupi-sherchan.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_12">
+      <navLabel>
+        <text>लक्ष्मीप्रसाद देवकोटा</text>
+      </navLabel>
+      <content src="text/laxmiprasad-devkota.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_13">
+      <navLabel>
+        <text>देवकोटा : केही फ्ल्यासब्याक</text>
+      </navLabel>
+      <content src="text/devkota-kehi-flashback.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_14">
+      <navLabel>
+        <text>लेखनाथ पौड्याल</text>
+      </navLabel>
+      <content src="text/lekhnath-paudyal.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_15">
+      <navLabel>
+        <text>विश्वेश्वरप्रसाद कोइराला</text>
+      </navLabel>
+      <content src="text/bishweshworprasad-koirala.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_16">
+      <navLabel>
+        <text>हृदयचन्द्रसिंह प्रधान</text>
+      </navLabel>
+      <content src="text/hridayachandrasingh-pradhan.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_17">
+      <navLabel>
+        <text>शङ्कर लामिछाने</text>
+      </navLabel>
+      <content src="text/shankar-lamichhane.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>
